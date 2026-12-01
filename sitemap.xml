@@ -1,115 +1,289 @@
-<?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://andriinikiforov.com/Andrii-Nikiforov.html</loc>
-        <lastmod>2026-03-16T01:37:14+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Andrii-Nikiforov.html</loc>
-        <lastmod>2026-03-16T01:37:14+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/index.html</loc>
-        <lastmod>2026-03-16T01:37:14+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/index.html</loc>
-        <lastmod>2026-03-16T01:37:14+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Exposure.html</loc>
-        <lastmod>2025-11-27T00:50:39+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Exposure.html</loc>
-        <lastmod>2025-11-27T00:50:39+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/About-me.html</loc>
-        <lastmod>2025-11-28T21:35:15+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/About-me.html</loc>
-        <lastmod>2025-11-28T21:35:15+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Wood.html</loc>
-        <lastmod>2025-11-27T01:00:52+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Wood.html</loc>
-        <lastmod>2025-11-27T01:00:52+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/thoughts.html</loc>
-        <lastmod>2025-11-27T00:59:35+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/thoughts.html</loc>
-        <lastmod>2025-11-27T00:59:35+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Mith.html</loc>
-        <lastmod>2025-11-27T00:53:01+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Mith.html</loc>
-        <lastmod>2025-11-27T00:53:01+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Park-sculpture.html</loc>
-        <lastmod>2025-11-27T00:56:40+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Park-sculpture.html</loc>
-        <lastmod>2025-11-27T00:56:40+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/NewClassicalArt.html</loc>
-        <lastmod>2025-11-27T00:54:45+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/NewClassicalArt.html</loc>
-        <lastmod>2025-11-27T00:54:45+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/articles.html</loc>
-        <lastmod>2025-11-27T01:08:21+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/articles.html</loc>
-        <lastmod>2025-11-27T01:08:21+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Five-lines.html</loc>
-        <lastmod>2025-11-27T00:51:32+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Five-lines.html</loc>
-        <lastmod>2025-11-27T00:51:32+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/The-first.html</loc>
-        <lastmod>2025-11-27T00:57:51+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/The-first.html</loc>
-        <lastmod>2025-11-27T00:57:51+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/exhibition-myth.html</loc>
-        <lastmod>2025-11-29T19:15:49+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/exhibition-myth.html</loc>
-        <lastmod>2025-11-29T19:15:49+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/Privat-art.html</loc>
-        <lastmod>2026-03-16T01:37:49+02:00</lastmod>
-    </url>
-    <url>
-        <loc>https://andriinikiforov.com/en/Privat-art.html</loc>
-        <lastmod>2026-03-16T01:37:49+02:00</lastmod>
-    </url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://andriinikiforov.com/</loc>
+    <lastmod>2026-03-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/</loc>
+    <lastmod>2026-03-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Exposure.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Exposure.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Exposure.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Exposure.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Newclassicart.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pershavchytelkapreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/mifprocorabelpamiatipreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tvoryrozdumypreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/derevopreviev.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Exposure.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Exposure.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Exposure.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Exposure.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Newclassicart.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pershavchytelkapreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/mifprocorabelpamiatipreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tvoryrozdumypreviev.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/derevopreviev.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/About-me.html</loc>
+    <lastmod>2025-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/About-me.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/About-me.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/About-me.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/About-me.html</loc>
+    <lastmod>2025-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/About-me.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/About-me.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/About-me.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Wood.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Wood.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Wood.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Wood.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Sadpocynutyi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Maky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Bydiak.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Abstractportrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/postmodernismohuman.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/pisnyashpacaukronidereva.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/vdiachnyierodii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/michvovkomisovoiy.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/zyma.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/zaitcivkushchah.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tanec.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/muza.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Wood.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Wood.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Wood.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Wood.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Sadpocynutyi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Maky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Bydiak.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Abstractportrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/postmodernismohuman.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/pisnyashpacaukronidereva.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/vdiachnyierodii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/michvovkomisovoiy.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/zyma.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/zaitcivkushchah.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tanec.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/muza.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/thoughts.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/thoughts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/thoughts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/thoughts.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vseidechvsemynaech1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/saintYrii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tishopiznaly.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/obmanchik.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/vochikuvanni.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/naprudzennia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/thoughts.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/thoughts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/thoughts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/thoughts.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vseidechvsemynaech1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/saintYrii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/tishopiznaly.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/obmanchik.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/vochikuvanni.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/naprudzennia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Mith.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Mith.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Mith.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Mith.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Rulovyi_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vranishniazoria_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Opivnichnazoria_skulptorAndriiNikiforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Yanholshchosurmyt_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Opivnichnirozdumy_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Biliarichky_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pidsontsem_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vtemnytsi_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Mith.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Mith.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Mith.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Mith.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Rulovyi_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vranishniazoria_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Opivnichnazoria_skulptorAndriiNikiforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Yanholshchosurmyt_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Opivnichnirozdumy_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Biliarichky_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pidsontsem_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vtemnytsi_skulptorAndriiNykyforov.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Park-sculpture.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Park-sculpture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Park-sculpture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Park-sculpture.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/SimiaznanaboDbailyvymrukamvchyteliv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vyrmiachiv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/UsikrapkynadI.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Park-sculpture.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Park-sculpture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Park-sculpture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Park-sculpture.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/PershavchytelkaRakurs3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/SimiaznanaboDbailyvymrukamvchyteliv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Vyrmiachiv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/UsikrapkynadI.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/NewClassicalArt.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/NewClassicalArt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/NewClassicalArt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/NewClassicalArt.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Cat.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Skrypal.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Portret.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Banduryst.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pershavchytelka.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Dvoieichas1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Dvoieichas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/NewClassicalArt.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/NewClassicalArt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/NewClassicalArt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/NewClassicalArt.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Cat.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Skrypal.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Portret.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Banduryst.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Pershavchytelka.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Dvoieichas1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Dvoieichas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/articles.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/articles.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/articles.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/articles.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Five-lines.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Five-lines.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Five-lines.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Five-lines.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Five-lines.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Five-lines.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Five-lines.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Five-lines.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/The-first.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/The-first.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/The-first.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/The-first.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/The-first.html</loc>
+    <lastmod>2025-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/The-first.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/The-first.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/The-first.html"/>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/exhibition-myth.html</loc>
+    <lastmod>2025-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/exhibition-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/exhibition-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/exhibition-myth.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth6.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/exhibition-myth.html</loc>
+    <lastmod>2025-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/exhibition-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/exhibition-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/exhibition-myth.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://andriinikiforov.com/images/Myth6.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/Privat-art.html</loc>
+    <lastmod>2026-03-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Privat-art.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Privat-art.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Privat-art.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/58bcd9ee-05b8-74b4-1811-f279dea7294d.JPG</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://andriinikiforov.com/en/Privat-art.html</loc>
+    <lastmod>2026-03-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://andriinikiforov.com/Privat-art.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andriinikiforov.com/en/Privat-art.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andriinikiforov.com/Privat-art.html"/>
+    <image:image><image:loc>https://andriinikiforov.com/images/58bcd9ee-05b8-74b4-1811-f279dea7294d.JPG</image:loc></image:image>
+  </url>
 </urlset>

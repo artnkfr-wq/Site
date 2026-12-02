@@ -1,7 +1,7 @@
  .u-section-1 {
   filter: none;
-  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/GifPromo.gif');
-  background-position: 50% 50%, 50% 50%;
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/GifPromo-poster.jpg?rand=1faa');
+  background-position: 50% 50%;
   background-repeat: no-repeat, no-repeat;
   background-size: cover, cover;
 }

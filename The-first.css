@@ -85,6 +85,7 @@ body { margin: 0px; }
 article, aside, details, figcaption, figure, footer, header, main, menu, nav, section, summary { display: block; }
 a { background-color: transparent; }
 a:active, a:hover { outline-width: 0px; }
+h1 { font-size: 2em; margin: 0.67em 0px; }
 img { border-style: none; }
 svg:not(:root) { overflow: hidden; }
 button, html [type="button"], [type="reset"], [type="submit"] { appearance: button; }
@@ -707,6 +708,7 @@ html { font-size: 16px; }
 .u-body { font-size: 1rem; line-height: 1.6; }
 .u-body h1, .u-body h2, .u-body h3, .u-body h4, .u-body h5, .u-body h6 { padding: 0px; }
 h1, h2, h3, h4, h5, h6 { margin-top: 0px; margin-bottom: 0.5rem; line-height: 1.2; font-weight: 500; color: inherit; }
+h1 { font-size: 2.25rem; }
 h2 { font-size: 1.5rem; }
 h3 { font-size: 1.25rem; }
 p { margin-top: 0px; padding: 0px; margin-bottom: 0.5rem; }
@@ -1314,6 +1316,7 @@ a.u-button-style:hover > .u-text-hover-grey-70, a.u-button-style.hover > .u-text
 .u-custom-color-14, .u-body.u-custom-color-14, section.u-custom-color-14::before, .u-custom-color-14 > .u-audio-main-layout-wrapper::before, .u-custom-color-14 > .u-container-layout::before, .u-custom-color-14 > .u-inner-container-layout::before, .u-custom-color-14.u-sidenav::before, .u-container-layout.u-container-layout.u-custom-color-14::before, .u-table-alt-custom-color-14 tr:nth-child(2n) { color: #ffffff; background-color: #f5ab23; }
 .u-custom-color-15, .u-body.u-custom-color-15, section.u-custom-color-15::before, .u-custom-color-15 > .u-audio-main-layout-wrapper::before, .u-custom-color-15 > .u-container-layout::before, .u-custom-color-15 > .u-inner-container-layout::before, .u-custom-color-15.u-sidenav::before, .u-container-layout.u-container-layout.u-custom-color-15::before, .u-table-alt-custom-color-15 tr:nth-child(2n) { color: #ffffff; background-color: #d29da4; }
 .u-body { --theme-sheet-width-xl: 1140px; --theme-sheet-width-lg: 940px; --theme-sheet-width-md: 720px; --theme-sheet-width-sm: 540px; --theme-sheet-width-xs: 340px; }
+h1:not(.u-title) { font-size: 6rem; line-height: 1.1; margin-top: 20px; margin-bottom: 20px; font-family: Montserrat, sans-serif; text-transform: uppercase; font-weight: 700; }
 h2:not(.u-subtitle) { font-size: 4.5rem; line-height: 1.1; margin-top: 20px; margin-bottom: 20px; font-family: Montserrat, sans-serif; text-transform: uppercase; font-weight: 700; }
 h3 { font-weight: 400; font-size: 2.25rem; line-height: 1.2; margin-top: 20px; margin-bottom: 20px; font-family: Montserrat, sans-serif; text-transform: uppercase; }
 p.u-small-text { font-size: 0.875rem; margin-top: 20px; margin-bottom: 20px; }
@@ -1322,6 +1325,15 @@ a { font-size: 1.125rem; line-height: 1.6; }
 .u-btn { margin-top: 20px; margin-bottom: 20px; border-radius: 30px; border-style: solid; border-width: 2px; text-transform: uppercase; font-family: Montserrat, sans-serif; line-height: 1.4; }
 .u-btn { border-radius: 30px; }
 .u-body { background-attachment: fixed; }
+@media (max-width: 1199px) {
+  h1:not(.u-title) { font-size: 3.75rem; }
+}
+@media (max-width: 767px) {
+  h1:not(.u-title) { font-size: 3rem; }
+}
+@media (max-width: 575px) {
+  h1:not(.u-title) { font-size: 2.25rem; }
+}
 @media (max-width: 767px) {
   h2:not(.u-subtitle) { font-size: 2.25rem; }
 }
